@@ -1,0 +1,12 @@
+{
+  "name": "mmorpg-server",
+  "version": "0.0.4",
+  "description": "Servidor de nuestro MMORPG",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
