@@ -1,0 +1,13 @@
+{
+  "name": "mmorpg-server",
+  "version": "0.0.4",
+  "private": true,
+  "description": "Servidor autoritativo inicial del MMORPG",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
